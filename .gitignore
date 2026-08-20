@@ -1,0 +1,9 @@
+# C++ compiled files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+
+# VS Code
+.vscode/
